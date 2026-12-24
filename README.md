@@ -1,20 +1,5 @@
 <h1>NVIDIA AI Blueprint: Nsight Copilot</h1>
 
-<!-- frontend:start -->
-## Project explorer
-
-A browsable front end for this repository, built from its own README, Compose files, dependency manifests and folder layout. Clone the repository and open `frontend/index.html` in a browser to explore it.
-
-| Overview | Architecture |
-|---|---|
-| ![Overview](docs/frontend/overview.png) | ![Architecture](docs/frontend/architecture.png) |
-
-| Tech stack | Files |
-|---|---|
-| ![Tech stack](docs/frontend/stack.png) | ![Files](docs/frontend/files.png) |
-<!-- frontend:end -->
-
-
 GPU development demands deep expertise across CUDA, parallel computing, and performance optimization. Developers frequently context-switch between documentation, code examples, and best practices scattered across multiple sources. Traditional code assistants lack the specialized knowledge required for high-performance GPU programming.
 
 This blueprint deploys **Nsight Copilot** on DGX Spark — a self-hosted backend for the Nsight Copilot Visual Studio Code extension that delivers expert-level, contextually aware answers to complex CUDA challenges, generates optimized CUDA snippets and kernels from natural language descriptions, and grounds every response in authoritative CUDA documentation via retrieval-augmented generation. Developers can run the backend locally on DGX Spark and connect the IDE extension without sending prompts or code to an external service. Benchmarked using the **[ComputeEval](https://github.com/NVIDIA/compute-eval)** framework for assessing CUDA-related task proficiency.
